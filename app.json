@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Photo Tournament",
+    "slug": "photo-tournament",
+    "version": "1.0.0",
+    "scheme": "phototournament",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.phototournament.app"
+    },
+    "android": {
+      "package": "com.phototournament.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Photo Tournament uses your selected photos to create private, on-device comparisons.",
+          "savePhotosPermission": "Photo Tournament can save your chosen keepers to your photo library.",
+          "granularPermissions": ["photo"]
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
