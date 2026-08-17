@@ -1,5 +1,6 @@
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 
+import { PixelGraphic } from '../../components/PixelGraphic';
 import { PlaceholderPanel } from '../../components/PlaceholderPanel';
 import { PrimaryButton } from '../../components/PrimaryButton';
 import { ScreenScaffold } from '../../components/ScreenScaffold';
@@ -22,6 +23,7 @@ export function OnboardingScreen({ navigation }: Props) {
       title="Every favorite earns its place."
       description="Turn a crowded camera roll into a handful of easy, side-by-side decisions."
     >
+      <PixelGraphic name="camera" size={144} />
       <PlaceholderPanel
         label="PHOTO TOURNAMENT"
         detail="Your photos stay the hero. The tournament simply helps you choose."

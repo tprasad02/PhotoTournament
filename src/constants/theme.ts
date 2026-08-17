@@ -24,7 +24,11 @@ export const spacing = {
 } as const;
 
 export const radius = {
-  sm: 10,
-  md: 18,
-  lg: 28,
+  sm: 3,
+  md: 5,
+  lg: 7,
+} as const;
+
+export const fonts = {
+  pixel: 'PressStart2P_400Regular',
 } as const;

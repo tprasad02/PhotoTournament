@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import { PrimaryButton } from '../../components/PrimaryButton';
 import { ScreenScaffold } from '../../components/ScreenScaffold';
-import { colors, radius, spacing } from '../../constants/theme';
+import { colors, fonts, radius, spacing } from '../../constants/theme';
 import type { RootStackParamList } from '../../navigation/types';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'PhotoBattle'>;
@@ -13,8 +13,7 @@ export function PhotoBattleScreen({ navigation }: Props) {
     <ScreenScaffold
       eyebrow="BATTLE 01 / 07"
       title="Choose the memory that advances."
-      description="Photo interaction is deliberately non-functional in this Week 1 route placeholder."
-      showProgress
+      description="Photo interaction is non-functional in this route placeholder."
     >
       <View style={styles.battleRow}>
         <View style={[styles.photo, styles.leftPhoto]}><Text style={styles.photoLabel}>PHOTO A</Text></View>
@@ -32,21 +31,23 @@ const styles = StyleSheet.create({
     flex: 1,
     aspectRatio: 0.78,
     borderRadius: radius.md,
+    borderWidth: 3,
+    borderColor: colors.border,
     alignItems: 'center',
     justifyContent: 'center',
   },
   leftPhoto: { backgroundColor: colors.blue },
   rightPhoto: { backgroundColor: colors.mint },
-  photoLabel: { color: colors.plum, fontWeight: '900', fontSize: 12, letterSpacing: 1.2 },
+  photoLabel: { color: colors.plum, fontFamily: fonts.pixel, fontSize: 8, lineHeight: 14 },
   vsBadge: {
     zIndex: 1,
     marginHorizontal: -spacing.md,
     backgroundColor: colors.pink,
-    borderWidth: 2,
+    borderWidth: 3,
     borderColor: colors.border,
     paddingVertical: spacing.sm,
     paddingHorizontal: spacing.md,
     transform: [{ rotate: '-3deg' }],
   },
-  vsText: { color: colors.plum, fontWeight: '900', fontSize: 15 },
+  vsText: { color: colors.plum, fontFamily: fonts.pixel, fontSize: 13 },
 });

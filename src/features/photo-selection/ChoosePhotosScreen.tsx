@@ -1,6 +1,7 @@
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 
 import { PlaceholderPanel } from '../../components/PlaceholderPanel';
+import { PixelGraphic } from '../../components/PixelGraphic';
 import { PrimaryButton } from '../../components/PrimaryButton';
 import { ScreenScaffold } from '../../components/ScreenScaffold';
 import { useAppState } from '../../hooks/useAppState';
@@ -21,11 +22,12 @@ export function ChoosePhotosScreen({ navigation }: Props) {
     <ScreenScaffold
       eyebrow="STEP 1 · PHOTO ACCESS"
       title="Choose one moment."
-      description="Date ranges, albums, permission handling, and native photo selection plug into this boundary next week."
+      description="Photos come from Apple Photos on iOS or your Android media library after you choose to grant access."
     >
+      <PixelGraphic name="photos" />
       <PlaceholderPanel
         label="PHOTO LIBRARY PLACEHOLDER"
-        detail="The native service is ready; this screen does not request access yet."
+        detail="The native photo service is ready. Access is requested only after a user action."
         tone="blue"
       />
       <PrimaryButton label="Use Demo Selection" onPress={continueToAnalysis} tone="lavender" />

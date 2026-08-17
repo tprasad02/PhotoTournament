@@ -9,7 +9,7 @@ import { TournamentResultsScreen } from '../features/results/TournamentResultsSc
 import { GoalSelectionScreen } from '../features/tournament/GoalSelectionScreen';
 import { PhotoBattleScreen } from '../features/tournament/PhotoBattleScreen';
 import { TournamentPreviewScreen } from '../features/tournament/TournamentPreviewScreen';
-import { colors } from '../constants/theme';
+import { colors, fonts } from '../constants/theme';
 import type { RootStackParamList } from './types';
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -23,7 +23,7 @@ export function AppNavigator() {
         headerShadowVisible: false,
         headerStyle: { backgroundColor: colors.cream },
         headerTintColor: colors.plum,
-        headerTitleStyle: { fontWeight: '700' },
+        headerTitleStyle: { fontFamily: fonts.pixel, fontSize: 11 },
         headerBackButtonDisplayMode: 'minimal',
       }}
     >

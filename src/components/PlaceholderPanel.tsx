@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-import { colors, radius, spacing } from '../constants/theme';
+import { colors, fonts, radius, spacing } from '../constants/theme';
 
 type PlaceholderPanelProps = {
   label: string;
@@ -28,9 +28,21 @@ const styles = StyleSheet.create({
   panel: {
     minHeight: 124,
     borderRadius: radius.md,
+    borderWidth: 3,
+    borderColor: colors.border,
     padding: spacing.lg,
     justifyContent: 'space-between',
+    shadowColor: colors.border,
+    shadowOffset: { width: 3, height: 3 },
+    shadowOpacity: 1,
+    shadowRadius: 0,
   },
-  label: { color: colors.plum, fontSize: 13, fontWeight: '900', letterSpacing: 1.4 },
+  label: {
+    color: colors.plum,
+    fontFamily: fonts.pixel,
+    fontSize: 8,
+    lineHeight: 15,
+    letterSpacing: 0.4,
+  },
   detail: { color: colors.plum, fontSize: 16, lineHeight: 23, fontWeight: '600' },
 });

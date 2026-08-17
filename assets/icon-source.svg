@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" shape-rendering="crispEdges">
+  <rect width="1024" height="1024" fill="#FFF8EA"/>
+  <path fill="#D8CBF3" d="M128 128h128v64h128v-64h128v64h128v-64h128v64h128v128h-64v128h64v128h-64v128h64v192H128V768h64V640h-64V512h64V384h-64z"/>
+
+  <!-- Camera top -->
+  <rect x="304" y="208" width="288" height="64" fill="#30273B"/>
+  <rect x="352" y="240" width="192" height="64" fill="#F2B7CE"/>
+
+  <!-- Camera body with a hard pixel outline -->
+  <path fill="#30273B" d="M176 272h672v544H176V272zm64 64v416h544V336H240z"/>
+  <rect x="240" y="336" width="544" height="416" fill="#AABAF0"/>
+  <rect x="272" y="368" width="128" height="48" fill="#BFE2D0"/>
+  <rect x="672" y="368" width="64" height="64" fill="#30273B"/>
+  <rect x="688" y="384" width="32" height="32" fill="#F8D98A"/>
+
+  <!-- Stepped lens -->
+  <path fill="#30273B" d="M368 368h256v32h32v32h32v256h-32v32h-32v32H368v-32h-32v-32h-32V432h32v-32h32z"/>
+  <path fill="#FFFCF5" d="M400 416h192v32h32v224h-32v32H400v-32h-32V448h32z"/>
+  <rect x="416" y="464" width="160" height="192" fill="#30273B"/>
+  <rect x="448" y="496" width="96" height="128" fill="#D8CBF3"/>
+  <rect x="480" y="528" width="64" height="64" fill="#30273B"/>
+
+  <!-- Bottom highlight -->
+  <rect x="272" y="704" width="128" height="16" fill="#B9DCF0"/>
+</svg>

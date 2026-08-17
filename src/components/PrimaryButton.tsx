@@ -1,6 +1,6 @@
-import { Pressable, StyleSheet, Text, type ViewStyle } from 'react-native';
+import { Pressable, StyleSheet, Text, View, type ViewStyle } from 'react-native';
 
-import { colors, radius, spacing } from '../constants/theme';
+import { colors, fonts, radius, spacing } from '../constants/theme';
 
 type PrimaryButtonProps = {
   label: string;
@@ -28,6 +28,7 @@ export function PrimaryButton({ label, onPress, tone = 'pink', style }: PrimaryB
         style,
       ]}
     >
+      <View pointerEvents="none" style={styles.highlight} />
       <Text style={styles.label}>{label}</Text>
     </Pressable>
   );
@@ -38,7 +39,7 @@ const styles = StyleSheet.create({
     minHeight: 54,
     alignItems: 'center',
     justifyContent: 'center',
-    borderWidth: 2,
+    borderWidth: 3,
     borderColor: colors.border,
     borderRadius: radius.sm,
     paddingHorizontal: spacing.lg,
@@ -53,11 +54,21 @@ const styles = StyleSheet.create({
     transform: [{ translateX: 2 }, { translateY: 2 }],
     shadowOffset: { width: 2, height: 2 },
   },
+  highlight: {
+    position: 'absolute',
+    top: 4,
+    left: 6,
+    right: 6,
+    height: 3,
+    backgroundColor: colors.white,
+    opacity: 0.45,
+  },
   label: {
     color: colors.plum,
-    fontSize: 15,
-    fontWeight: '800',
-    letterSpacing: 1.2,
+    fontFamily: fonts.pixel,
+    fontSize: 9,
+    lineHeight: 16,
+    letterSpacing: 0.2,
     textTransform: 'uppercase',
   },
 });
